@@ -3,7 +3,8 @@ import React from 'react'
 const DynamicContent = () => {
 
     const name = "sanidhya naik";
-    const date = new Date().toLocaleDateString()
+    const date = new Date().toLocaleDateString();
+    
   return (
 
     <div>

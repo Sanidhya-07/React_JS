@@ -7,6 +7,8 @@ const ProductInfo = () => {
         "price": "$1299",
         "Availability": "In Stock"
     }
+
+    
   return (
     <div>
         <h2>Product Name : {product.name}</h2>

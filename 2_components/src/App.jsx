@@ -9,20 +9,18 @@ import List from "./component/List";
 
 const App = () => {
   return (
-      <div>
-        {/* <Card /> */}
-        
-        <Header />
-        <MainContent />
-        <Footer /> 
+    <div>
+      {/* <Card /> */}
 
+      <Header />
+      <MainContent />
+      <Footer />
 
-      {/* <DynamicContent />
-      <ProductInfo /> */}
+      {/* <DynamicContent /> */}
+      {/* <ProductInfo /> */}
 
       {/* <List /> */}
-
-      </div>
+    </div>
   );
 };
 
