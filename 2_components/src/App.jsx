@@ -11,18 +11,16 @@ const App = () => {
   return (
       <div>
         {/* <Card /> */}
-
-{/*         
-
+        
         <Header />
         <MainContent />
         <Footer /> 
-*/}
+
 
       {/* <DynamicContent />
       <ProductInfo /> */}
 
-      <List />
+      {/* <List /> */}
 
       </div>
   );
