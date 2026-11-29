@@ -7,7 +7,7 @@
 
 //using arrow function...2
 const Greet = () =>{
-    return <h1> HELLO <span style={{color: 'orange'}}>SANIDHYA NAIK</span></h1>
+    return <h1> HELLO  I'm <span> SANIDHYA NAIK </span> </h1>
 }
 
 export default Greet;

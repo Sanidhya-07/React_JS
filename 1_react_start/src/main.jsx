@@ -6,8 +6,9 @@ import Greet from "./Greet.jsx";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
+
     <App />
     <Greet />
-    <Greet />
+    
   </StrictMode>,
 );
