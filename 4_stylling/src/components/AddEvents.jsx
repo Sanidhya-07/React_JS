@@ -18,9 +18,11 @@ const AddEvents = () => {
         <button onClick={ () => {alert("you clicked button")}}>
             Click Me
         </button>
+
         <p onMouseMove={MoveHandler}>
             Lorem, ipsum dolor sit amet consectetur adipisicing elit. Et, voluptate.
         </p>
+        
         <p onCopy={CopyHandler}>
             lorem, ipsum dolor sit amet consectetur adipisicing elit. Et, voluptate.
             lorem, ipsum dolor sit amet consectetur adipisicing elit. Et, voluptate.
