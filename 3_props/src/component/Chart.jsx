@@ -1,9 +1,19 @@
 import React from 'react'
 
-const Chart = (props) => {
+// const Chart = (props) => {
+//   return (
+//     <div>
+//         {props.children}
+//     </div>
+//   )
+// }
+
+
+// childrens in props by destructuring
+const Chart = ({children}) => {
   return (
     <div>
-        {props.children}
+        {children}
     </div>
   )
 }

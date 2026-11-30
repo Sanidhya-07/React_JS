@@ -1,10 +1,12 @@
 import React from 'react'
 
-const Product = (props) => {
+
+//by using destructuring
+const Product = ({name,price}) => {
   return (
     <div>
-        <h1>Product Name : {props.name}</h1>
-        <p>Price: ${props.price}</p>
+        <h1>Product Name : {name}</h1>
+        <p>Price: ${price}</p>
     </div>
   )
 }

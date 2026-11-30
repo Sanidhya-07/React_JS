@@ -7,30 +7,37 @@
 .card {
 
   padding: 20px;
-  border: 1px solid red;
+  border: 2px solid rgb(10, 4, 4);
   width: 300px;
   border-radius: 8px;
   background-color: rgba(35, 31, 31, 0.364);
-  margin :20px;
+  margin-top:20px;
+  text-align: center;
 }
 
 .card img{
   
   width: 200px;
   height: 200px;
-  border-radius: 50%;
+  border-radius: 20%;
   object-fit: cover;
 }
 
 .card button{
-  padding: 10px;
+  padding: 10px 30px;
   border-radius: 10px;
-  background-color:rgb(69, 62, 62);
+  border: none;
+  background-color:rgb(24, 19, 19);
   color: white;
   cursor: pointer;
+  margin-top: 10px;
+  
 }
 
 .parent{
   display: flex;
+  justify-content: flex-start;
   flex-wrap: wrap;
+  align-content:start;
+  gap: 40px;
 }
