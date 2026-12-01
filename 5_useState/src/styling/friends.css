@@ -1,0 +1,14 @@
+*{
+    padding: 0px;
+    box-sizing: border-box;
+    text-align:start;
+    background-color: azure;
+}
+
+li{
+    margin: 20px;
+    font-size: 20px;
+    color: goldenrod;
+    gap: 10px;
+
+}
