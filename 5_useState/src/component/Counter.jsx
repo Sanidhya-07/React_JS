@@ -13,10 +13,15 @@ const Counter = () => {
     setCount((count) => count + 1);
   };
 
+  const decrementFunction = () => {
+    setCount((count) => count - 1);
+  };
+
   return (
     <div>
       <h1>{count}</h1>
       <button onClick={incrementFunction}>Increse Me</button>
+      <button onClick={decrementFunction}>Decrese Me</button>
     </div>
   );
 };
