@@ -1,0 +1,20 @@
+*{
+    background-color:cadetblue;
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: rgba(31, 26, 26, 0.5);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover{
+    transform: scale(1.2);
+    color:chocolate;
+}

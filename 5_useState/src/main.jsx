@@ -9,10 +9,10 @@ import ArrayOfMovies from './component/arrayOfMovies'
 createRoot(document.getElementById('root')).render(
   <StrictMode>
 
-    {/* <Counter /> */}
+    <Counter />
     {/* <Friends /> */}
     {/* <Movie /> */}
-    <ArrayOfMovies />
+    {/* <ArrayOfMovies /> */}
 
   </StrictMode>,
 )
