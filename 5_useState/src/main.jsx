@@ -5,14 +5,16 @@ import Counter from './component/counter'
 import Friends from './component/Friends'
 import Movie from './component/movie'
 import ArrayOfMovies from './component/arrayOfMovies'
+import Todo from './component/todo'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
 
-    <Counter />
+    {/* <Counter /> */}
     {/* <Friends /> */}
     {/* <Movie /> */}
     {/* <ArrayOfMovies /> */}
+    <Todo />
 
   </StrictMode>,
 )

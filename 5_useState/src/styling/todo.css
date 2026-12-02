@@ -1,0 +1,31 @@
+form{
+    height: 100px;
+    width: 400px;
+    text-align: center;
+    border: 1px solid burlywood;
+    margin-top: 20px;
+    padding: 10px;
+}
+
+input{
+    height: 50%;
+    width: 60%;
+    margin-right: 2em;
+    border: 2px solid black;
+    padding: 5px;
+    border-radius: 5px;
+    font-size: medium;
+}
+
+input[placeholder]{
+    
+    color: brown;
+}
+
+input:hover{
+    transform: scale(1.05);
+}
+
+li{
+    color: black;
+}
