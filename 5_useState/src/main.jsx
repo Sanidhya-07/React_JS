@@ -4,13 +4,15 @@ import './index.css'
 import Counter from './component/counter'
 import Friends from './component/Friends'
 import Movie from './component/movie'
+import ArrayOfMovies from './component/arrayOfMovies'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
 
     {/* <Counter /> */}
     {/* <Friends /> */}
-    <Movie />
+    {/* <Movie /> */}
+    <ArrayOfMovies />
 
   </StrictMode>,
 )

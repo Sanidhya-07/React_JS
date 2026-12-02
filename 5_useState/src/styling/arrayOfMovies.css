@@ -1,0 +1,8 @@
+.movie{
+    display: flex;
+    justify-content: space-evenly;
+}
+.chnageMovieButton{
+    text-align: center;
+
+}
