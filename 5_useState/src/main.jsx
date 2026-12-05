@@ -7,6 +7,8 @@ import Movie from "./component/movie";
 import ArrayOfMovies from "./component/arrayOfMovies";
 import Todo from "./component/todo";
 import Profile from "./component/profile";
+import CopyInput from "./component/copyInput";
+// import PopUpContent from "./component/popUpContent";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
@@ -15,6 +17,7 @@ createRoot(document.getElementById("root")).render(
     {/* <Movie /> */}
     {/* <ArrayOfMovies /> */}
     {/* <Todo /> */}
-    <Profile />
+    {/* <Profile /> */}
+    <CopyInput />
   </StrictMode>,
 );
