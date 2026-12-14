@@ -1,10 +1,8 @@
-import React from 'react'
-import Todo from './components/Todo'
+import React from 'react';
+import Todo from './Todo';
 
 const App = () => {
-  return (
-     <Todo />
-  )
-}
+  return <Todo />;
+};
 
-export default App
+export default App;
