@@ -9,20 +9,34 @@ const Todo = () => {
   const [task, settask] = useState([]);
 
   const handleFormSubmit = (inputvalue) => {
-    const trimmedInputValue = inputvalue.trim();
+    // destructuring
+    const { id, content, checked } = inputvalue;
+
+    const trimmedInputValue = content.trim();
 
     if (!trimmedInputValue) return;
 
-    if (task.includes(trimmedInputValue)) {
-      return;
-    }
+    //here inputvalue is object
+    if (task.find((curObject) => curObject.content === content)) return;
 
-    settask((prevTask) => [...prevTask, trimmedInputValue]);
+    settask((prevTask) => [...prevTask, { id, content, checked }]);
   };
 
   const handleInputDeletetask = (value) => {
-    const updatedTask = task.filter((CurValue) => CurValue !== value);
+    const updatedTask = task.filter((CurValue) => CurValue.content !== value);
     settask(updatedTask);
+  };
+
+  const onHandleCheckToDo = (data) => {
+    const updatedtask = task.map((curObj) => {
+      if (curObj.content === data) {
+        return { ...curObj, checked: !curObj.checked };
+      } else {
+        return curObj;
+      }
+    });
+
+    settask(updatedtask);
   };
 
   return (
@@ -37,12 +51,14 @@ const Todo = () => {
 
       <section className="myOrdList">
         <ul>
-          {task.map((curElement, index) => {
+          {task.map((curElement) => {
             return (
               <Todo_list
-                data={curElement}
-                key={index}
+                key={curElement.id}
+                data={curElement.content}
+                checked={curElement.checked}
                 onHandleDeleteToDo={handleInputDeletetask}
+                onHandleCheckToDo={onHandleCheckToDo}
               />
             );
           })}

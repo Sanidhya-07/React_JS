@@ -1,11 +1,20 @@
 import React from "react";
 import { MdCheck, MdDeleteForever } from "react-icons/md";
 
-const Todo_list = ({ data, key, onHandleDeleteToDo }) => {
+const Todo_list = ({
+  data,
+  checked,
+  onHandleDeleteToDo,
+  onHandleCheckToDo,
+}) => {
   return (
-    <li key={key} className="todo-item">
-      <span>{data}</span>
-      <button type="button" className="check-btn">
+    <li className="todo-item">
+      <span className={checked ? "checkList" : "notCheckList"}>{data}</span>
+      <button
+        type="button"
+        className="check-btn"
+        onClick={() => onHandleCheckToDo(data)}
+      >
         <MdCheck />
       </button>
       <button

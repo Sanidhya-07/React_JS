@@ -1,19 +1,18 @@
 import React, { useState } from "react";
 
 const Todo_form = ({ onToDoAdd }) => {
-  const [inputvalue, setInputValue] = useState("");
+  const [inputvalue, setInputValue] = useState({});
 
   const handleInputChange = (inputValue) => {
-    setInputValue(inputValue);
+    setInputValue({ id: inputValue, content: inputValue, checked: false });
   };
 
   const handleFormSubmit = (event) => {
-
     event.preventDefault();
 
     onToDoAdd(inputvalue);
-    
-    setInputValue("");
+
+    setInputValue({ id: "", content: "", checked: false });
   };
 
   return (
@@ -24,7 +23,7 @@ const Todo_form = ({ onToDoAdd }) => {
             type="text"
             autoComplete="off"
             className="todo-input"
-            value={inputvalue}
+            value={inputvalue.content}
             onChange={(event) => handleInputChange(event.target.value)}
           />
         </div>
