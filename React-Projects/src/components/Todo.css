@@ -5,16 +5,20 @@
   justify-content: center;
 } */
 
-
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
 .todo-container {
-  align-items: center;
   display: flex;
   flex-direction: column;
+  align-items: center;
   min-height: 100vh;
   padding-top: 3%;
-  background-image: linear-gradient(100deg, #001214, #001f29);
-  color: white;
+  background-image: linear-gradient(100deg, #01191bd8, #012c3a9b);
+  color: burgundy;
   transition: 0.3s linear;
   overflow: hidden;
 }
@@ -85,22 +89,27 @@ form input::placeholder {
 button {
   border: none;
   outline: none;
-  transition: box-shadow 200ms ease, background-color 200ms ease-in-out;
+  transition:
+    box-shadow 200ms ease,
+    background-color 200ms ease-in-out;
   background-color: #2c3e50;
   color: rgb(0, 0, 0);
+  height: 100%;
 }
 
 form button:hover {
   cursor: pointer;
   background-color: #f1c40f;
+  font-size: 20px;
+  color: white;
 }
 
 form button {
-  padding: 10.8px;
+  padding: 10px;
   font-size: 17px;
   border-top-right-radius: 15px;
   border-bottom-right-radius: 15px;
-  min-width: 100px;
+  min-width: 10px;
   background-color: #5dade2;
   color: var(--secondary-color);
 }
@@ -139,10 +148,12 @@ span {
   display: grid;
   grid-template-columns: 1fr 0.3fr 0.3fr;
   justify-content: start;
-  gap: 1.6rem;
+  gap: 1.2rem;
   /*align-items: center;
     */ /*wrapsthelinks*/
   overflow-wrap: anywhere;
+  text-align: center;
+  font-size: 1.8rem;
 }
 
 li span {
@@ -156,7 +167,7 @@ li span {
   cursor: pointer;
   width: 3rem;
   height: 3rem;
-  border-radius: 80%;
+  border-radius: 70%;
   margin: 0 5px;
   background-color: #fff;
   color: rgb(0, 0, 0);
@@ -194,4 +205,5 @@ li span {
 
 .clear-btn:hover {
   background-color: #8d1407;
+  color: #f2f3f462;
 }

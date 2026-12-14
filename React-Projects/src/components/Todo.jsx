@@ -27,6 +27,7 @@ const Todo = () => {
     event.preventDefault();
 
     const trimmedInputValue = inputvalue.trim();
+
     if (!trimmedInputValue) return;
 
     if (task.includes(trimmedInputValue)) {
@@ -36,6 +37,11 @@ const Todo = () => {
 
     settask((prevTask) => [...prevTask, trimmedInputValue]);
     setInputValue("");
+  };
+
+  const handleInputDeletetask = (value) => {
+    const updatedTask = task.filter((CurValue) => CurValue !== value);
+    settask(updatedTask);
   };
 
   return (
@@ -57,7 +63,7 @@ const Todo = () => {
             />
           </div>
           <div>
-            <button type="submit" className="todo-btn">
+            <button type="submit" className="form-button">
               Add Task
             </button>
           </div>
@@ -72,12 +78,27 @@ const Todo = () => {
               <button type="button" className="check-btn">
                 <MdCheck />
               </button>
-              <button type="button" className="delete-btn">
+              <button
+                type="button"
+                className="delete-btn"
+                onClick={() => handleInputDeletetask(curElement)}
+              >
                 <MdDeleteForever />
               </button>
             </li>
           ))}
         </ul>
+      </section>
+
+      <section>
+        <button
+          className="clear-btn"
+          onClick={() => {
+            settask([]);
+          }}
+        >
+          CLEAR ALL
+        </button>
       </section>
     </section>
   );
