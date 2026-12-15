@@ -5,8 +5,15 @@ import Todo_DateTime from "./components/Todo_DateTime";
 import Todo_form from "./components/Todo_form";
 import Todo_list from "./components/Todo_list";
 
+const todoKey = "reactTodo";
+
 const Todo = () => {
-  const [task, settask] = useState([]);
+  const [task, settask] = useState(() => {
+    const savedData = localStorage.getItem(todoKey);
+
+    if (!savedData) return [];
+    return JSON.parse(savedData);
+  });
 
   const handleFormSubmit = (inputvalue) => {
     // destructuring
@@ -38,6 +45,8 @@ const Todo = () => {
 
     settask(updatedtask);
   };
+
+  localStorage.setItem(todoKey, JSON.stringify(task));
 
   return (
     <section className="todo-container">
